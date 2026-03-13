@@ -1,0 +1,148 @@
+/* Page Background */
+.add-blog-wrapper {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f0fdf4, #ecfdf5);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Card */
+.add-blog-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 1100px;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.add-blog__title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #111827;
+}
+
+/* Form Layout */
+.add-blog__form {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 40px;
+}
+
+/* Left & Right */
+.add-blog__left,
+.add-blog__right {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fields */
+.add-blog__field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.add-blog__field label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+/* Inputs */
+.add-blog__field input,
+.add-blog__field textarea,
+.add-blog__field select {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  background: #fff;
+}
+
+.add-blog__field input:focus,
+.add-blog__field textarea:focus,
+.add-blog__field select:focus {
+  outline: none;
+  border-color: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.15);
+}
+
+/* Textarea */
+.add-blog__field textarea {
+  resize: vertical;
+  min-height: 280px;
+  line-height: 1.6;
+}
+
+/* Image Preview */
+.image-preview {
+  margin-top: 10px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+.image-preview img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Success */
+.add-blog__success {
+  margin-bottom: 20px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #ecfdf3;
+  color: #166534;
+  border: 1px solid #22c55e;
+}
+
+/* Error */
+.error {
+  margin-bottom: 20px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #ef4444;
+}
+
+/* Button */
+.add-blog__actions {
+  grid-column: 1 / -1;
+  margin-top: 10px;
+}
+
+.btn-primary {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 12px 26px;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #16a34a;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .add-blog__form {
+    grid-template-columns: 1fr;
+  }
+
+  .add-blog-card {
+    padding: 25px;
+  }
+}

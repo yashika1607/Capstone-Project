@@ -1,0 +1,146 @@
+/* ===============================
+   FULL PAGE LAYOUT
+================================= */
+
+.blog-list {
+  width: 100vw;
+  margin: 0;
+  padding: 50px 60px;
+  box-sizing: border-box;
+  background: linear-gradient(to bottom, #fffdf4, #ffffff);
+}
+
+/* ===============================
+   HEADER
+================================= */
+
+.blog-list__header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.blog-list__title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #1e4620;
+  margin-bottom: 10px;
+}
+
+.blog-list__subtitle {
+  font-size: 16px;
+  color: #6b7280;
+}
+
+/* ===============================
+   CONTROLS
+================================= */
+
+.blog-list__controls {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.blog-list__search input {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  width: 220px;
+  background-color: #fffef7;
+  outline: none;
+}
+
+.blog-list__search input:focus {
+  border-color: #eab308;
+}
+
+.blog-list__sort {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #fffef7;
+}
+
+/* ===============================
+   CATEGORY FILTER PILLS
+================================= */
+
+.blog-list__filters {
+  margin-bottom: 40px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.blog-list__pill {
+  padding: 8px 18px;
+  border-radius: 30px;
+  border: 1px solid #e5e7eb;
+  background: #fffef7;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.blog-list__pill:hover {
+  background: #fef3c7;
+}
+
+.blog-list__pill--active {
+  background: #facc15;
+  border-color: #facc15;
+  color: #1e4620;
+  font-weight: 600;
+}
+
+/* ===============================
+   BLOG GRID
+================================= */
+
+.blog-list__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 35px;
+}
+
+/* ===============================
+   PAGINATION
+================================= */
+
+.blog-list__pagination {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.blog-list__pagination button {
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  background: #1e4620;
+  color: white;
+  cursor: pointer;
+}
+
+.blog-list__pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ===============================
+   LOADING & ERROR
+================================= */
+
+.loading,
+.error {
+  width: 100%;
+  text-align: center;
+  padding: 80px 0;
+  font-size: 18px;
+}

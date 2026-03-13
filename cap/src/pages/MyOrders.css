@@ -1,0 +1,156 @@
+.myorders-wrapper {
+  margin-top: 48px;
+  padding-bottom: 64px;
+  padding: 0 16px;
+}
+
+.myorders-header-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.myorders-heading {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.myorders-subtitle {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.myorders-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.myorders-filters select {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  font-size: 0.85rem;
+  background-color: #ffffff;
+}
+
+.myorders-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.myorders-stat-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 12px 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.myorders-stat-card .stat-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7280;
+}
+
+.myorders-stat-card .stat-value {
+  display: block;
+  margin-top: 2px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.order-container {
+  margin-bottom: 40px;
+  padding: 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  max-width: 64rem;
+  background-color: #fff;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.order-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #ffffff;
+  color: rgba(31, 41, 55, 0.7);
+  padding: 20px 0;
+}
+
+.border-bottom {
+  border-bottom: 1px solid #d1d5db;
+}
+
+@media (min-width: 768px) {
+  .order-item {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.order-product {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+@media (min-width: 768px) {
+  .order-product {
+    margin-bottom: 0;
+  }
+}
+
+.order-image-container {
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.order-image {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.order-product-details {
+  margin-left: 16px;
+}
+
+.product-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.order-info {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.order-amount {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .myorders-header-row {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,44 @@
+/* FULL WIDTH TOP BAR */
+.blogs-topbar {
+  width: 100%;
+  background: linear-gradient(135deg, #1e4620, #2f6b35);
+  padding: 18px 40px;
+  box-sizing: border-box;
+}
+
+/* INNER FLEX */
+.blogs-topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* TITLE */
+.blogs-title {
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* ADD BLOG BUTTON */
+.add-blog-btn {
+  background: white;
+  color: #1e4620;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.add-blog-btn:hover {
+  background: #e8f5e9;
+  transform: translateY(-2px);
+}
+
+/* Active */
+.add-blog-btn.active {
+  background: #c8e6c9;
+}

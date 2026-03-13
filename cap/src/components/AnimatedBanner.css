@@ -1,0 +1,88 @@
+/* Remove default body margin */
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* prevent horizontal scroll */
+}
+
+.ifco-wrapper {
+  display: flex;
+  height: 75vh;
+
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+
+  margin-top: 40px;   /* 👈 ADD THIS (adjust value) */
+
+  overflow: hidden;
+}
+
+/* PANELS */
+.ifco-panel {
+  position: relative;
+  cursor: pointer;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+
+/* Hover glow */
+.ifco-panel:hover {
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.45),
+    0 0 40px rgba(255, 255, 255, 0.15);
+  z-index: 3;
+}
+
+/* Overlay */
+.ifco-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.15),
+    rgba(0, 0, 0, 0.45)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Vertical text */
+.ifco-text {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-size: 3rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 4px;
+  transition: all 0.4s ease;
+}
+
+/* Hover text effect */
+.ifco-panel:hover .ifco-text {
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  transform: scale(1.05);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .ifco-wrapper {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .ifco-panel {
+    height: 200px;
+  }
+
+  .ifco-text {
+    writing-mode: horizontal-tb;
+    font-size: 2rem;
+  }
+}

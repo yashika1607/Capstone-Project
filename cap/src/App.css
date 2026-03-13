@@ -1,0 +1,78 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: "Inter", sans-serif;
+  background-color: #f5f2ea;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* =========================
+   APP CONTAINER
+========================= */
+
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   DEFAULT PAGE LAYOUT
+   (Normal pages with spacing)
+========================= */
+
+.default-layout {
+  width: 100%;
+  padding: 40px 70px;
+}
+
+/* =========================
+   FULL WIDTH LAYOUT
+   (Blogs, Seller)
+========================= */
+
+.full-width-layout {
+  width: 100%;
+  padding: 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1024px) {
+  .default-layout {
+    padding: 30px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .default-layout {
+    padding: 20px;
+  }
+}
+
+/* Hide scrollbars for horizontal strips */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
